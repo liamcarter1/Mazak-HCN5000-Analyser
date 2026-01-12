@@ -1,0 +1,5 @@
+{
+  "name": "Citizen CNC Program Analyzer_latest",
+  "description": "An intelligent editor for Citizen Cincom 600-series CNC programs. It provides syntax validation, cycle time estimation, and toolpath visualization powered by Gemini.",
+  "requestFramePermissions": []
+}
